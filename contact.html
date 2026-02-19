@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | SG Refrigeration & Air Conditioning Services</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        .error-message {
+            color: var(--accent);
+            font-size: 0.85rem;
+            margin-top: 5px;
+            display: none;
+        }
+
+        input.invalid,
+        select.invalid,
+        textarea.invalid {
+            border-color: var(--accent);
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                SG <span>REFRIGERATION</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="index.html#why-choose">Why Us</a></li>
+                <li><a href="services.html#amc">AMC Plans</a></li>
+                <li><a href="contact.html" style="color: var(--secondary);">Contact</a></li>
+            </ul>
+            <div class="header-btns">
+                <a href="tel:+919699565195" class="btn btn-primary" style="padding: 8px 20px;">
+                    <i data-lucide="phone"></i> Call Now
+                </a>
+            </div>
+            <div class="mobile-toggle">
+                <i data-lucide="menu"></i>
+            </div>
+        </div>
+    </header>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2>Get In Touch</h2>
+                <p>Have a cooling emergency? Our team is ready to help you!</p>
+            </div>
+
+            <div class="contact-container">
+                <!-- Info Section -->
+                <div class="contact-info-card">
+                    <h3 style="margin-bottom: 30px;">Contact Details</h3>
+
+                    <div class="info-item">
+                        <i data-lucide="user"></i>
+                        <div>
+                            <p style="opacity: 0.7; font-size: 0.9rem;">Contact Person</p>
+                            <p style="font-weight: 600;">Sarthak Ghenand</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <i data-lucide="phone"></i>
+                        <div>
+                            <p style="opacity: 0.7; font-size: 0.9rem;">Phone Number</p>
+                            <p style="font-weight: 600;"><a href="tel:+919699565195">+91 96995 65195</a></p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <i data-lucide="message-circle"></i>
+                        <div>
+                            <p style="opacity: 0.7; font-size: 0.9rem;">WhatsApp</p>
+                            <p style="font-weight: 600;"><a href="https://wa.me/919699565195" target="_blank">Chat with
+                                    us</a></p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <i data-lucide="map-pin"></i>
+                        <div>
+                            <p style="opacity: 0.7; font-size: 0.9rem;">Location</p>
+                            <p style="font-weight: 600;">Pune, Maharashtra, India</p>
+                        </div>
+                    </div>
+
+                    <div
+                        style="margin-top: 40px; height: 200px; border-radius: 8px; background: rgba(255,255,255,0.1); display: flex; align-items: center; justify-content: center; overflow: hidden;">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d121059.03447396985!2d73.7805654!3d18.5248902!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2bf2e67410e9c%3A0x82d977183dff17d!2sPune%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1708450000000!5m2!1sen!2sin"
+                            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+
+                <!-- Form Section -->
+                <div class="contact-form">
+                    <form id="bookingForm">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" placeholder="Enter your name" required>
+                            <span class="error-message" id="nameError">Please enter your name.</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" placeholder="Enter phone number" required>
+                            <span class="error-message" id="phoneError">Please enter a valid phone number.</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="service">Service Type</label>
+                            <select id="service" required>
+                                <option value="">Select a service</option>
+                                <option value="ac-repair">AC Repair</option>
+                                <option value="installation">Installation</option>
+                                <option value="gas-charging">Gas Charging</option>
+                                <option value="amc">AMC Plan</option>
+                                <option value="fridge-repair">Refrigeration Repair</option>
+                            </select>
+                            <span class="error-message" id="serviceError">Please select a service.</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="date">Preferred Date</label>
+                            <input type="date" id="date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" rows="4" placeholder="Tell us about your issue..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Booking
+                            Request</button>
+                    </form>
+                    <div id="successMessage"
+                        style="display: none; text-align: center; margin-top: 20px; color: green; font-weight: 600;">
+                        <i data-lucide="check-circle"
+                            style="display: block; margin: 0 auto 10px; width: 40px; height: 40px;"></i>
+                        Thank you! Your request has been sent successfully. We will call you shortly.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer style="background-color: #002244; color: white; padding: 40px 0 20px; margin-top: 50px;">
+        <div class="container text-center">
+            <p>&copy; 2024 SG Refrigeration & Air Conditioning Services by Sarthak Ghenand.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/919699565195" class="whatsapp-float" target="_blank">
+        <i data-lucide="message-square"></i>
+    </a>
+
+    <script src="js/main.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
